@@ -24,7 +24,9 @@ public class CorsConfig {
                         .map(String::trim)
                         .toList()
         );
-
+        System.out.println(
+    "CORS ALLOWED ORIGINS: " + allowedOrigins
+);
         configuration.setAllowedMethods(
                 Arrays.asList(
                         "GET",
